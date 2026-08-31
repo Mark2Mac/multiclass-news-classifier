@@ -1,0 +1,15 @@
+# Multiclass News Classifier — what the notebook and main.py actually import.
+#
+# Every line here is imported somewhere in the repository; nothing is listed
+# "just in case". `sklearn` is the import name, `scikit-learn` the package.
+#
+# NO PINNED VERSIONS, and the reason is worth writing down rather than leaving
+# to guesswork: this project never recorded the versions it ran with. The
+# notebook stores no `pip freeze`, no library version in any output cell, and
+# the only environment trace is the kernel metadata (Python 3.14.3). Pinning
+# numbers nobody measured would look reproducible without being so.
+matplotlib
+numpy
+pandas
+scikit-learn
+seaborn
